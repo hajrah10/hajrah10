@@ -1,16 +1,15 @@
-## Hi there 👋
+## Hi, I'm Hajrah 👋
 
-<!--
-**hajrah10/hajrah10** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Business Analytics & AI student at **UT Dallas** (Marketing Analytics concentration). I like turning messy business data into clear answers, and I'm building my SQL and Power BI skills one project at a time.
 
-Here are some ideas to get you started:
+### Projects
+| Project | What it is | Tools |
+|---|---|---|
+| [HajusCreations Sales Analysis](https://github.com/hajrah10/hajuscreations-sales-sql) | Cleaned real sales data from the small business I started at 12, built a 3-table database, answered business questions with SQL, and made a Power BI dashboard | SQL (SQLite), Python, Power BI |
+| [Cue](https://cue-producer.lovable.app/) | Agentic AI social media manager built in 24 hours at the AI Biz Club no-code hackathon (top 12 of ~100) | Lovable |
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Currently learning
+SQL · Power BI · data visualization · AI tools for business
+
+### Connect
+[LinkedIn](https://www.linkedin.com/in/hajrahiqbal)
