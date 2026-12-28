@@ -1,4 +1,4 @@
-## Hi, I'm Hajrah 👋
+## Hi, I'm Hajrah
 
 I'm a Business Analytics & AI student at **UT Dallas** (Marketing Analytics concentration). I like turning messy business data into clear answers, and I'm building my SQL and Power BI skills one project at a time.
 
